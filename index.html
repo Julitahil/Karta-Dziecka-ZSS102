@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poznajmy się — Karta dziecka · ZSS nr 102</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap');
+
+  :root {
+    --bg: #f4efe6;
+    --paper: #fdfbf6;
+    --ink: #2e2a23;
+    --ink-soft: #6a6256;
+    --accent: #b5683e;
+    --accent-soft: #e8d4c4;
+    --sage: #7c8a6f;
+    --sage-soft: #e1e6da;
+    --line: #ddd3c2;
+    --shadow: rgba(46, 42, 35, 0.10);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Newsreader', Georgia, serif;
+    background: var(--bg);
+    background-image:
+      radial-gradient(circle at 12% 18%, rgba(181,104,62,0.06) 0%, transparent 38%),
+      radial-gradient(circle at 88% 82%, rgba(124,138,111,0.08) 0%, transparent 42%);
+    color: var(--ink);
+    line-height: 1.65;
+    font-size: 17px;
+    padding: 0 0 80px;
+  }
+
+  /* ---------- NAGŁÓWEK ---------- */
+  header {
+    background: linear-gradient(160deg, #3a4636 0%, #4a5a40 55%, #5c6e4d 100%);
+    color: #f4efe6;
+    padding: 56px 28px 64px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -1px;
+    height: 40px;
+    background: var(--bg);
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  }
+  .logo {
+    width: 92px;
+    height: 92px;
+    margin: 0 auto 22px;
+    background: #fdfbf6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.22);
+  }
+  .logo img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    display: block;
+  }
+  .eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #c9d3bd;
+    margin-bottom: 18px;
+    font-family: 'Newsreader', serif;
+  }
+  header h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: clamp(2.1rem, 5.5vw, 3.4rem);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    max-width: 16ch;
+    margin: 0 auto 18px;
+  }
+  header h1 em { font-style: italic; color: #e6c9a8; }
+  header p {
+    max-width: 46ch;
+    margin: 0 auto;
+    font-size: 1.06rem;
+    color: #dfe4d4;
+  }
+
+  /* ---------- UKŁAD ---------- */
+  .wrap {
+    max-width: 820px;
+    margin: -24px auto 0;
+    padding: 0 22px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* ---------- WSTĘP ---------- */
+  .intro {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 30px 32px;
+    box-shadow: 0 14px 40px var(--shadow);
+    margin-bottom: 34px;
+  }
+  .intro p { color: var(--ink-soft); margin-bottom: 12px; }
+  .intro p:last-child { margin-bottom: 0; }
+  .intro .lead {
+    font-size: 1.18rem;
+    color: var(--ink);
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+  }
+  .note {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-top: 18px;
+    padding: 14px 16px;
+    background: var(--sage-soft);
+    border-radius: 12px;
+    font-size: 0.95rem;
+    color: #4d5743;
+  }
+  .note svg { flex-shrink: 0; margin-top: 2px; }
+
+  /* ---------- SEKCJE ---------- */
+  section {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 30px 32px 34px;
+    margin-bottom: 26px;
+    box-shadow: 0 8px 26px var(--shadow);
+  }
+  .sec-head {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+  .sec-num {
+    flex-shrink: 0;
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Fraunces', serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+  section h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 1.5rem;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+  .sec-sub {
+    color: var(--ink-soft);
+    font-size: 0.97rem;
+    margin: 4px 0 24px 62px;
+    font-style: italic;
+  }
+  @media (max-width: 540px) {
+    .sec-sub { margin-left: 0; }
+  }
+
+  /* ---------- POLA ---------- */
+  .field { margin-bottom: 22px; }
+  .field:last-child { margin-bottom: 0; }
+  label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 7px;
+    color: var(--ink);
+  }
+  .hint {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    font-style: italic;
+    margin-bottom: 9px;
+    font-weight: 400;
+  }
+  input[type="text"], input[type="date"], input[type="tel"], textarea {
+    width: 100%;
+    font-family: 'Newsreader', serif;
+    font-size: 1rem;
+    color: var(--ink);
+    background: #fffefb;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 11px 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(181,104,62,0.13);
+  }
+  textarea { resize: vertical; min-height: 88px; line-height: 1.6; }
+  textarea.tall { min-height: 120px; }
+
+  .grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  @media (max-width: 540px) {
+    .grid2 { grid-template-columns: 1fr; gap: 0; }
+    .grid2 .field { margin-bottom: 18px; }
+  }
+
+  /* ---------- CHECKBOXY / TAGI ---------- */
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 4px;
+  }
+  .chip {
+    position: relative;
+  }
+  .chip input { position: absolute; opacity: 0; pointer-events: none; }
+  .chip label {
+    display: block;
+    margin: 0;
+    padding: 8px 15px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: #fffefb;
+    cursor: pointer;
+    font-size: 0.93rem;
+    font-weight: 400;
+    color: var(--ink-soft);
+    transition: all 0.18s;
+    user-select: none;
+  }
+  .chip label:hover { border-color: var(--sage); }
+  .chip input:checked + label {
+    background: var(--sage);
+    border-color: var(--sage);
+    color: #fff;
+  }
+  .chip input:focus-visible + label {
+    box-shadow: 0 0 0 3px rgba(124,138,111,0.3);
+  }
+
+  /* ---------- DEKORACJA ---------- */
+  .divider {
+    text-align: center;
+    color: var(--accent);
+    margin: 4px 0 24px;
+    font-size: 1.1rem;
+    letter-spacing: 0.5em;
+  }
+
+  /* ---------- PRZYCISKI ---------- */
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+    margin-top: 36px;
+  }
+  button {
+    font-family: 'Fraunces', serif;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 14px 30px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.2s, background 0.2s;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(181,104,62,0.32);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(181,104,62,0.4); }
+  .btn-secondary {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--line);
+  }
+  .btn-secondary:hover { background: #fffefb; border-color: var(--accent); }
+
+  /* ---------- STOPKA ---------- */
+  footer {
+    text-align: center;
+    margin: 48px auto 0;
+    max-width: 820px;
+    padding: 0 22px;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+  footer .heart { color: var(--accent); }
+  .footer-logo {
+    width: 44px;
+    height: 44px;
+    margin: 0 auto 14px;
+    opacity: 0.85;
+  }
+  .footer-logo img { width: 100%; height: 100%; object-fit: contain; }
+
+  .save-msg {
+    text-align: center;
+    margin-top: 16px;
+    font-style: italic;
+    color: var(--sage);
+    min-height: 24px;
+    transition: opacity 0.3s;
+  }
+
+  /* ---------- DRUK ---------- */
+  @media print {
+    body { background: #fff; font-size: 12px; padding: 0; }
+    header { background: #fff; color: #000; padding: 20px 0; }
+    header::after { display: none; }
+    .logo {
+      box-shadow: none;
+      width: 64px; height: 64px;
+      margin-bottom: 12px;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    .logo img { width: 52px; height: 52px; }
+    .footer-logo { display: none; }
+    .eyebrow, header p { color: #444; }
+    header h1 em { color: #000; }
+    .wrap { margin-top: 20px; max-width: 100%; }
+    section, .intro {
+      box-shadow: none;
+      border: 1px solid #bbb;
+      page-break-inside: avoid;
+      margin-bottom: 14px;
+    }
+    .actions, .save-msg, .note { display: none; }
+    input, textarea {
+      border: none;
+      border-bottom: 1px solid #999;
+      border-radius: 0;
+      background: transparent;
+    }
+    .chip input:checked + label { background: #ddd; color: #000; -webkit-print-color-adjust: exact; }
+    .sec-num { background: #eee; color: #000; -webkit-print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="data:image/png;base64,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" alt="Logo Zespołu Szkół Specjalnych nr 102"></div>
+  <div class="eyebrow">Zespół Szkół Specjalnych nr 102</div>
+  <h1>Poznajmy <em>Wasze dziecko</em><br>zanim poznamy ucznia</h1>
+  <p>Karta, w której to Państwo jesteście ekspertami. Tu liczy się każdy szczegół, który pomoże nam zaopiekować się dzieckiem dobrze.</p>
+</header>
+
+<div class="wrap">
+
+  <!-- WSTĘP -->
+  <div class="intro">
+    <p class="lead">Dziękujemy, że powierzacie nam swoje dziecko.</p>
+    <p>Diagnoza i orzeczenie mówią nam wiele — ale nie powiedzą, co dziecko lubi na śniadanie, czego się boi, jak się uspokaja ani co potrafi rozśmieszyć je do łez. Tę wiedzę macie tylko Państwo.</p>
+    <p>Ta karta jest miejscem na to wszystko. Prosimy wypełnić ją tak, jak Państwu wygodnie — można pominąć każde pytanie, na które nie chcecie albo nie potraficie odpowiedzieć. Nie ma tu odpowiedzi dobrych ani złych. Liczy się tylko Wasze dziecko, takie jakie jest.</p>
+    <div class="note">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c8a6f" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <span>Możecie wypełnić kartę na ekranie i zapisać ją na swoim urządzeniu, albo wydrukować i uzupełnić długopisem. Treści są poufne i służą wyłącznie zespołowi pracującemu z dzieckiem.</span>
+    </div>
+  </div>
+
+  <form id="karta">
+
+  <!-- 1. PODSTAWY -->
+  <section>
+    <div class="sec-head">
+      <div class="sec-num">1</div>
+      <h2>Kim jest nasze dziecko</h2>
+    </div>
+    <p class="sec-sub">Zacznijmy od podstaw — i od imienia, którym dziecko najbardziej lubi być nazywane.</p>
+
+    <div class="grid2">
+      <div class="field">
+        <label for="imie">Imię i nazwisko dziecka</label>
+        <input type="text" id="imie" name="imie">
+      </div>
+      <div class="field">
+        <label for="zdrobnienie">Jak najchętniej się do niego zwracać?</label>
+        <span class="hint">Ulubione zdrobnienie, ksywka, forma imienia</span>
+        <input type="text" id="zdrobnienie" name="zdrobnienie">
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="field">
+        <label for="data">Data urodzenia</label>
+        <input type="date" id="data" name="data">
+      </div>
+      <div class="field">
+        <label for="klasa">Klasa / oddział, do którego dołącza</label>
+        <input type="text" id="klasa" name="klasa">
+      </div>
+    </div>
+    <div class="field">
+      <label for="opiekun">Osoby wypełniające kartę i pokrewieństwo</label>
+      <span class="hint">np. mama, tata, babcia, opiekun prawny</span>
+      <input type="text" id="opiekun" name="opiekun">
+    </div>
+    <div class="grid2">
+      <div class="field">
+        <label for="kontakt">Najlepszy kontakt do Państwa</label>
+        <input type="tel" id="kontakt" name="kontakt">
+      </div>
+      <div class="field">
+        <label for="jezyk">Język/i, w których mówi się w domu</label>
+        <input type="text" id="jezyk" name="jezyk">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. RODZINA -->
+  <section>
+    <div class="sec-head">
+      <div class="sec-num">2</div>
+      <h2>Świat domowy i rodzina</h2>
+    </div>
+    <p class="sec-sub">Dziecko przychodzi do nas z całym swoim domem. Podzielcie się tym, co uważacie za ważne — tylko tym, czym chcecie.</p>
+
+    <div class="field">
+      <label for="rodzina">Kto tworzy najbliższe otoczenie dziecka?</label>
+      <span class="hint">Rodzeństwo, dziadkowie, zwierzęta, ważne osoby — kto jest dla dziecka kimś bliskim</span>
+      <textarea id="rodzina" name="rodzina"></textarea>
+    </div>
+    <div class="field">
+      <label for="sytuacja">Czy jest coś z sytuacji rodzinnej, o czym warto, żebyśmy wiedzieli?</label>
+      <span class="hint">Zmiany, trudne momenty, rozłąki, sytuacje, które mogą wpływać na samopoczucie dziecka. Dzielcie się tym tylko, jeśli czujecie, że to pomoże.</span>
+      <textarea id="sytuacja" name="sytuacja" class="tall"></textarea>
+    </div>
+    <div class="field">
+      <label for="dzien">Jak wygląda zwykły dzień dziecka poza szkołą?</label>
+      <span class="hint">Rytm dnia, kto je odbiera, popołudnia, weekendy</span>
+      <textarea id="dzien" name="dzien"></textarea>
+    </div>
+  </section>
+
+  <div class="divider">· · ·</div>
+
+  <!-- 3. MOCNE STRONY -->
+  <section>
+    <div class="sec-head">
+      <div class="sec-num">3</div>
+      <h2>To, w czym dziecko rozkwita</h2>
+    </div>
+    <p class="sec-sub">Najważniejsza część tej karty. Chcemy poznać dziecko od strony jego radości i talentów.</p>
+
+    <div class="field">
+      <label for="pasje">Czym dziecko interesuje się najbardziej?</label>
+      <span class="hint">Pasje, tematy, w które potrafi zanurzyć się bez reszty — nawet jeśli wydają się nietypowe. To często najlepsza droga do kontaktu z dzieckiem.</span>
+      <textarea id="pasje" name="pasje" class="tall"></textarea>
+    </div>
+    <div class="field">
+      <label for="mocne">Co dziecku wychodzi dobrze? Z czego jest dumne?</label>
+      <textarea id="mocne" name="mocne"></textarea>
+    </div>
+    <div class="field">
+      <label for="radosc">Co niezawodnie wywołuje uśmiech albo radość?</label>
+      <span class="hint">Ulubiona zabawa, piosenka, miejsce, aktywność, osoba</span>
+      <textarea id="radosc" name="radosc"></textarea>
+    </div>
+    <div class="field">
+      <label for="motywacja">Co najlepiej zachęca dziecko do działania?</label>
+      <span class="hint">Pochwała, nagroda, wspólna zabawa, konkretny cel — co u Was działa</span>
+      <textarea id="motywacja" name="motywacja"></textarea>
+    </div>
+  </section>
+
+  <!-- 4. KOMUNIKACJA -->
+  <section>
+    <div class="sec-head">
+      <div class="sec-num">4</div>
+      <h2>Jak dziecko się porozumiewa</h2>
+    </div>
+    <p class="sec-sub">Chcemy zrozumieć dziecko — także wtedy, gdy nie mówi słowami.</p>
+
+    <div class="field">
+      <label>W jaki sposób dziecko najczęściej się komunikuje?</label>
+      <span class="hint">Zaznaczcie wszystko, co pasuje</span>
+      <div class="chips">
+        <span class="chip"><input type="checkbox" id="k1" name="komunikacja" value="Pełnymi zdaniami"><label for="k1">Pełnymi zdaniami</label></span>
+        <span class="chip"><input type="checkbox" id="k2" name="komunikacja" value="Pojedynczymi słowami"><label for="k2">Pojedynczymi słowami</label></span>
+        <span class="chip"><input type="checkbox" id="k3" name="komunikacja" value="Gestami"><label for="k3">Gestami</label></span>
+        <span class="chip"><input type="checkbox" id="k4" name="komunikacja" value="Mimiką"><label for="k4">Mimiką</label></span>
+        <span class="chip"><input type="checkbox" id="k5" name="komunikacja" value="Obrazkami / AAC"><label for="k5">Obrazkami / AAC</label></span>
+        <span class="chip"><input type="checkbox" id="k6" name="komunikacja" value="Prowadzeniem za rękę"><label for="k6">Prowadzeniem za rękę</label></span>
+        <span class="chip"><input type="checkbox" id="k7" name="komunikacja" value="Zachowaniem"><label for="k7">Zachowaniem</label></span>
+        <span class="chip"><input type="checkbox" id="k8" name="komunikacja" value="Po swojemu"><label for="k8">Po swojemu</label></span>
+      </div>
+    </div>
+    <div class="field">
+      <label for="rozumiemy">Po czym poznajecie, że dziecko coś chce, lubi lub czegoś nie chce?</label>
+      <span class="hint">Sygnały, które rozumiecie Wy — a których ktoś nowy mógłby nie zauważyć</span>
+      <textarea id="rozumiemy" name="rozumiemy" class="tall"></textarea>
+    </div>
+    <div class="field">
+      <label for="rozumie">Jak najlepiej mówić do dziecka, żeby Was zrozumiało?</label>
+      <span class="hint">Krótkie zdania, pokazywanie, uprzedzanie o zmianach, czas na odpowiedź</span>
+      <textarea id="rozumie" name="rozumie"></textarea>
+    </div>
+  </section>
+
+  <div class="divider">· · ·</div>
+
+  <!-- 5. EMOCJE -->
+  <section>
+    <div class="sec-head">
+      <div class="sec-num">5</div>
+      <h2>Emocje, trudne chwile i ukojenie</h2>
+    </div>
+    <p class="sec-sub">Każde dziecko miewa trudniejsze momenty. Im więcej wiemy, tym łagodniej możemy je przez nie przeprowadzić.</p>
+
+    <div class="field">
+      <label for="trudne">Co bywa dla dziecka trudne, stresujące lub przytłaczające?</label>
+      <span class="hint">Hałas, tłum, zmiany planu, pośpiech, konkretne sytuacje, dźwięki, zapachy</span>
+      <textarea id="trudne" name="trudne" class="tall"></textarea>
+    </div>
+    <div class="field">
+      <label for="sygnaly">Po czym poznajecie, że dziecku robi się trudno?</label>
+      <span class="hint">Wczesne sygnały — zanim emocje urosną</span>
+      <textarea id="sygnaly" name="sygnaly"></textarea>
+    </div>
+    <div class="field">
+      <label for="ukojenie">Co dziecku pomaga się uspokoić i poczuć bezpiecznie?</label>
+      <span class="hint">Ulubiony przedmiot, ciche miejsce, przytulenie, przerwa, rutyna, konkretne słowa</span>
+      <textarea id="ukojenie" name="ukojenie" class="tall"></textarea>
+    </div>
+    <div class="field">
+      <label for="unikac">Czego lepiej w takich chwilach nie robić?</label>
+      <span class="hint">Reakcje, które zwykle pogarszają sytuację</span>
+      <textarea id="unikac" name="unikac"></textarea>
+    </div>
+  </section>
+
+  <!-- 6. CODZIENNOŚĆ -->
+  <section>
+    <div class="sec-head">
+      <div class="sec-num">6</div>
+      <h2>Codzienność, ciało i potrzeby</h2>
+    </div>
+    <p class="sec-sub">Praktyczne sprawy, które sprawiają, że dzień dziecka w szkole będzie spokojniejszy.</p>
+
+    <div class="field">
+      <label for="jedzenie">Jedzenie — co dziecko lubi, czego nie tknie, o czym musimy wiedzieć</label>
+      <span class="hint">Ulubione i nielubiane potrawy, konsystencje, alergie, sposób jedzenia, picie</span>
+      <textarea id="jedzenie" name="jedzenie"></textarea>
+    </div>
+    <div class="field">
+      <label for="samodzielnosc">W czym dziecko jest samodzielne, a gdzie potrzebuje wsparcia?</label>
+      <span class="hint">Ubieranie, jedzenie, toaleta, mycie — opiszcie tak, jak jest naprawdę</span>
+      <textarea id="samodzielnosc" name="samodzielnosc"></textarea>
+    </div>
+    <div class="field">
+      <label for="zdrowie">Zdrowie i sprawy medyczne, o których powinniśmy wiedzieć</label>
+      <span class="hint">Leki przyjmowane w ciągu dnia, schorzenia, napady, sprawy wzroku/słuchu, na co zwracać uwagę</span>
+      <textarea id="zdrowie" name="zdrowie" class="tall"></textarea>
+    </div>
+    <div class="field">
+      <label for="sensoryka">Czy dziecko ma szczególną wrażliwość zmysłową?</label>
+      <span class="hint">Reakcje na dźwięki, światło, dotyk, metki, faktury, zapachy — to, co lubi i czego nie znosi</span>
+      <textarea id="sensoryka" name="sensoryka"></textarea>
+    </div>
+  </section>
+
+  <div class="divider">· · ·</div>
+
+  <!-- 7. OD RODZICA -->
+  <section>
+    <div class="sec-head">
+      <div class="sec-num">7</div>
+      <h2>To, co chcecie nam powiedzieć</h2>
+    </div>
+    <p class="sec-sub">Otwarta przestrzeń — tylko dla Was. Napiszcie wszystko, czego nie objęły wcześniejsze pytania.</p>
+
+    <div class="field">
+      <label for="wiedziec">Gdybyśmy mieli zapamiętać o Waszym dziecku tylko jedną rzecz — co to powinno być?</label>
+      <textarea id="wiedziec" name="wiedziec" class="tall"></textarea>
+    </div>
+    <div class="field">
+      <label for="obawy">Czego obawiacie się w związku z pójściem dziecka do nowej szkoły?</label>
+      <span class="hint">Możecie być całkowicie szczerzy — to pomoże nam zadbać o spokojny start</span>
+      <textarea id="obawy" name="obawy"></textarea>
+    </div>
+    <div class="field">
+      <label for="nadzieje">Czego najbardziej życzycie dziecku na ten czas u nas?</label>
+      <textarea id="nadzieje" name="nadzieje"></textarea>
+    </div>
+    <div class="field">
+      <label for="dodatkowe">Cokolwiek jeszcze — tu jest na to miejsce</label>
+      <textarea id="dodatkowe" name="dodatkowe" class="tall"></textarea>
+    </div>
+  </section>
+
+  <div class="actions">
+    <button type="button" class="btn-primary" onclick="zapiszPlik()">Zapisz wypełnioną kartę</button>
+    <button type="button" class="btn-secondary" onclick="window.print()">Drukuj / zapisz jako PDF</button>
+    <button type="button" class="btn-secondary" onclick="wyczysc()">Wyczyść formularz</button>
+  </div>
+  <div class="save-msg" id="saveMsg"></div>
+
+  </form>
+</div>
+
+<footer>
+  <div class="footer-logo"><img src="data:image/png;base64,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" alt=""></div>
+  <p>Karta poznawcza dziecka · Zespół Szkół Specjalnych nr 102</p>
+  <p>Stworzona z myślą o tym, by każde dziecko zostało u nas dobrze zrozumiane <span class="heart">♥</span></p>
+</footer>
+
+<script>
+  const form = document.getElementById('karta');
+  const msg = document.getElementById('saveMsg');
+
+  // --- Automatyczny zapis roboczy w przeglądarce ---
+  const KEY = 'zss102-karta-dziecka';
+
+  function zbierzDane() {
+    const dane = {};
+    form.querySelectorAll('input, textarea').forEach(el => {
+      if (el.type === 'checkbox') {
+        if (el.checked) {
+          (dane[el.name] = dane[el.name] || []).push(el.value);
+        }
+      } else {
+        dane[el.name] = el.value;
+      }
+    });
+    return dane;
+  }
+
+  function pokazWiadomosc(tekst) {
+    msg.textContent = tekst;
+    msg.style.opacity = '1';
+    clearTimeout(window._msgT);
+    window._msgT = setTimeout(() => { msg.style.opacity = '0'; }, 4000);
+  }
+
+  // Zapis roboczy przy każdej zmianie (żeby nie stracić pracy)
+  form.addEventListener('input', () => {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(zbierzDane()));
+    } catch (e) { /* tryb prywatny przeglądarki — pomijamy */ }
+  });
+
+  // Odtworzenie roboczej wersji po ponownym otwarciu
+  window.addEventListener('DOMContentLoaded', () => {
+    try {
+      const zapis = localStorage.getItem(KEY);
+      if (!zapis) return;
+      const dane = JSON.parse(zapis);
+      form.querySelectorAll('input, textarea').forEach(el => {
+        if (el.type === 'checkbox') {
+          if (Array.isArray(dane[el.name]) && dane[el.name].includes(el.value)) {
+            el.checked = true;
+          }
+        } else if (dane[el.name] !== undefined) {
+          el.value = dane[el.name];
+        }
+      });
+    } catch (e) { /* pomijamy */ }
+  });
+
+  // --- Zapis wypełnionej karty do pliku ---
+  function zapiszPlik() {
+    const dane = zbierzDane();
+    const etykiety = {
+      imie: 'Imię i nazwisko dziecka',
+      zdrobnienie: 'Forma imienia / zdrobnienie',
+      data: 'Data urodzenia',
+      klasa: 'Klasa / oddział',
+      opiekun: 'Osoby wypełniające kartę',
+      kontakt: 'Kontakt',
+      jezyk: 'Język/i w domu',
+      rodzina: 'Najbliższe otoczenie dziecka',
+      sytuacja: 'Sytuacja rodzinna',
+      dzien: 'Zwykły dzień poza szkołą',
+      pasje: 'Zainteresowania i pasje',
+      mocne: 'Mocne strony / powody do dumy',
+      radosc: 'Co wywołuje radość',
+      motywacja: 'Co zachęca do działania',
+      komunikacja: 'Sposoby komunikacji',
+      rozumiemy: 'Sygnały: chce / lubi / nie chce',
+      rozumie: 'Jak mówić, by dziecko zrozumiało',
+      trudne: 'Co bywa trudne / stresujące',
+      sygnaly: 'Wczesne sygnały trudności',
+      ukojenie: 'Co pomaga się uspokoić',
+      unikac: 'Czego unikać w trudnych chwilach',
+      jedzenie: 'Jedzenie',
+      samodzielnosc: 'Samodzielność i potrzeba wsparcia',
+      zdrowie: 'Zdrowie i sprawy medyczne',
+      sensoryka: 'Wrażliwość zmysłowa',
+      wiedziec: 'Najważniejsza jedna rzecz',
+      obawy: 'Obawy związane z nową szkołą',
+      nadzieje: 'Życzenia dla dziecka',
+      dodatkowe: 'Dodatkowe informacje'
+    };
+
+    let tekst = 'KARTA POZNAWCZA DZIECKA\n';
+    tekst += 'Zespół Szkół Specjalnych nr 102\n';
+    tekst += 'Dokument poufny — wyłącznie dla zespołu pracującego z dzieckiem\n';
+    tekst += 'Data wypełnienia: ' + new Date().toLocaleDateString('pl-PL') + '\n';
+    tekst += '='.repeat(56) + '\n\n';
+
+    for (const klucz in etykiety) {
+      let wartosc = dane[klucz];
+      if (Array.isArray(wartosc)) wartosc = wartosc.join(', ');
+      tekst += etykiety[klucz].toUpperCase() + '\n';
+      tekst += (wartosc && wartosc.trim() ? wartosc : '— (nie wypełniono)') + '\n\n';
+    }
+
+    const naglowek = (dane.imie || 'karta').trim().replace(/\s+/g, '_').toLowerCase();
+    const blob = new Blob([tekst], { type: 'text/plain;charset=utf-8' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = 'karta_dziecka_' + naglowek + '.txt';
+    link.click();
+    URL.revokeObjectURL(link.href);
+
+    pokazWiadomosc('Karta została zapisana na Waszym urządzeniu.');
+  }
+
+  function wyczysc() {
+    if (!confirm('Czy na pewno wyczyścić wszystkie pola? Tej operacji nie da się cofnąć.')) return;
+    form.reset();
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    pokazWiadomosc('Formularz został wyczyszczony.');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
